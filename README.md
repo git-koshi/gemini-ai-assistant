@@ -10,4 +10,4 @@ A clean, console-based AI assistant that connects directly to Google's Gemini AP
 ## 📦 Prerequisites
 Install the required Google GenAI dependency before running the application:
 ```bash
-pip install -r requirements.txt
+pip install google-genai
